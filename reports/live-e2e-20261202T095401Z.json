@@ -1,0 +1,1667 @@
+{
+  "started": "2026-12-02T08:58:15Z",
+  "finished": "2026-12-02T09:54:01Z",
+  "contract": "0xA2C4A31C03CB6a497D0c0EE369BC6a27193596b7",
+  "fixture_base_url": "https://raw.githubusercontent.com/reza9133/waymark/f12399debcd6d8346be64fde893e56ada2ce9abf/fixtures/live/",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.41",
+    "network": "studionet",
+    "git_commit": "f12399debcd6d8346be64fde893e56ada2ce9abf",
+    "contract_sha256": "03a23a8499d6f52ec272db277e2646fabd38511ae8ddb2b41aa3aacb9a9b2c38",
+    "genlayer-py": "0.19.0",
+    "genlayer-test": "0.30.0",
+    "contract_version": "0.4.0"
+  },
+  "passed": 122,
+  "failed": 0,
+  "fatal": "",
+  "checks": [
+    {
+      "name": "contract answers get_info as Waymark",
+      "passed": true,
+      "expected": "Waymark",
+      "observed": "Waymark",
+      "section": "0. Preflight"
+    },
+    {
+      "name": "contract is v0.4.x with every AI feature",
+      "passed": true,
+      "expected": "0.4.x with ['ai_brief_audit', 'onchain_brief_snapshot', 'priority_queue', 'semantic_dedup', 'ai_findings_index', 'anchored_quotes']",
+      "observed": "0.4.0 with ['ai_brief_audit', 'onchain_brief_snapshot', 'priority_queue', 'semantic_dedup', 'ai_findings_index', 'anchored_quotes', 'standing', 'bounty_bundle']",
+      "section": "0. Preflight"
+    },
+    {
+      "name": "sponsor holds enough GEN (1.00400)",
+      "passed": true,
+      "expected": ">= 1004000000000000000",
+      "observed": "2107920819500009294",
+      "section": "1. Funding"
+    },
+    {
+      "name": "alpha holds enough GEN (1.00040)",
+      "passed": true,
+      "expected": ">= 1000400000000000000",
+      "observed": "2000800000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "bravo holds enough GEN (1.00040)",
+      "passed": true,
+      "expected": ">= 1000400000000000000",
+      "observed": "2000800000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "charlie holds enough GEN (1.00040)",
+      "passed": true,
+      "expected": ">= 1000400000000000000",
+      "observed": "2000800000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "delta holds enough GEN (1.00040)",
+      "passed": true,
+      "expected": ">= 1000400000000000000",
+      "observed": "2000800000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "echo holds enough GEN (1.00040)",
+      "passed": true,
+      "expected": ">= 1000400000000000000",
+      "observed": "2000800000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "foxtrot holds enough GEN (1.00040)",
+      "passed": true,
+      "expected": ">= 1000400000000000000",
+      "observed": "2000800000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "golf holds enough GEN (1.00040)",
+      "passed": true,
+      "expected": ">= 1000400000000000000",
+      "observed": "2000800000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "stranger holds enough GEN (1.00000)",
+      "passed": true,
+      "expected": ">= 1000000000000000000",
+      "observed": "2000000000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "open_bounty with a hostile brief was refused",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "2. AI brief audit refuses a hostile brief"
+    },
+    {
+      "name": "no bounty was created for the hostile brief",
+      "passed": true,
+      "expected": "bounty not found",
+      "observed": "bounty not found",
+      "section": "2. AI brief audit refuses a hostile brief"
+    },
+    {
+      "name": "bounty count unchanged",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "2. AI brief audit refuses a hostile brief"
+    },
+    {
+      "name": "the offered escrow was never locked",
+      "passed": true,
+      "expected": "credit 1000000000000000, locked budgets unchanged",
+      "observed": "credit 1000000000000000",
+      "section": "2. AI brief audit refuses a hostile brief"
+    },
+    {
+      "name": "the audit approved the brief and the bounty is open",
+      "passed": true,
+      "expected": "open",
+      "observed": "open",
+      "section": "3. Open bounty (AI audit, on-chain brief snapshot)"
+    },
+    {
+      "name": "budget escrowed",
+      "passed": true,
+      "expected": "3000000000000000",
+      "observed": "3000000000000000",
+      "section": "3. Open bounty (AI audit, on-chain brief snapshot)"
+    },
+    {
+      "name": "reward tiers stored",
+      "passed": true,
+      "expected": "[1000, 3000, 6000]",
+      "observed": "[1000, 3000, 6000]",
+      "section": "3. Open bounty (AI audit, on-chain brief snapshot)"
+    },
+    {
+      "name": "AI audit confidence is at least 80",
+      "passed": true,
+      "expected": ">= 80",
+      "observed": "97",
+      "section": "3. Open bounty (AI audit, on-chain brief snapshot)"
+    },
+    {
+      "name": "AI audit left a non-empty scope note",
+      "passed": true,
+      "expected": "non-empty",
+      "observed": "The bounty seeks factual errors and internal contradictions in the provided Harbor Ferry Handbook excerpt.",
+      "section": "3. Open bounty (AI audit, on-chain brief snapshot)"
+    },
+    {
+      "name": "the brief is pinned on chain, byte for byte",
+      "passed": true,
+      "expected": "1049 bytes equal to the fixture",
+      "observed": "1049 bytes",
+      "section": "3. Open bounty (AI audit, on-chain brief snapshot)"
+    },
+    {
+      "name": "pinned brief hash equals the committed hash",
+      "passed": true,
+      "expected": "0xc15922b9e4e9948e9d777f90f1443a1c5ee28b037917beb7037c94d6c06c1085",
+      "observed": "0xc15922b9e4e9948e9d777f90f1443a1c5ee28b037917beb7037c94d6c06c1085",
+      "section": "3. Open bounty (AI audit, on-chain brief snapshot)"
+    },
+    {
+      "name": "the budget was fully allocated (only the refused escrow remains as credit)",
+      "passed": true,
+      "expected": "credit gain 1000000000000000",
+      "observed": "1000000000000000",
+      "section": "3. Open bounty (AI audit, on-chain brief snapshot)"
+    },
+    {
+      "name": "on-chain bounty count grew by this bounty (>= 1)",
+      "passed": true,
+      "expected": ">= 1",
+      "observed": "1",
+      "section": "3. Open bounty (AI audit, on-chain brief snapshot)"
+    },
+    {
+      "name": "bounty appears in the on-chain index (list_bounties)",
+      "passed": true,
+      "expected": "found, open",
+      "observed": "open",
+      "section": "3. Open bounty (AI audit, on-chain brief snapshot)"
+    },
+    {
+      "name": "locked budgets grew by exactly the budget",
+      "passed": true,
+      "expected": ">= 3000000000000000",
+      "observed": "3000000000000000",
+      "section": "3. Open bounty (AI audit, on-chain brief snapshot)"
+    },
+    {
+      "name": "the sponsor cannot claim on their own bounty: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "4. Sealed claims in priority order"
+    },
+    {
+      "name": "the sponsor cannot claim on their own bounty: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "4. Sealed claims in priority order"
+    },
+    {
+      "name": "a claim without credit for the stake is refused: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "4. Sealed claims in priority order"
+    },
+    {
+      "name": "a claim without credit for the stake is refused: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "4. Sealed claims in priority order"
+    },
+    {
+      "name": "seven claims are on file",
+      "passed": true,
+      "expected": "7",
+      "observed": "7",
+      "section": "4. Sealed claims in priority order"
+    },
+    {
+      "name": "priority numbers follow the filing order",
+      "passed": true,
+      "expected": "[0, 1, 2, 3, 4, 5, 6]",
+      "observed": "[0, 1, 2, 3, 4, 5, 6]",
+      "section": "4. Sealed claims in priority order"
+    },
+    {
+      "name": "every claim is sealed and holds its stake",
+      "passed": true,
+      "expected": "all filed with 300000000000000",
+      "observed": "[('filed', 300000000000000), ('filed', 300000000000000), ('filed', 300000000000000), ('filed', 300000000000000), ('filed', 300000000000000), ('filed', 300000000000000), ('filed', 300000000000000)]",
+      "section": "4. Sealed claims in priority order"
+    },
+    {
+      "name": "locked stakes grew by seven stakes",
+      "passed": true,
+      "expected": "2100000000000000",
+      "observed": "2100000000000000",
+      "section": "4. Sealed claims in priority order"
+    },
+    {
+      "name": "queue head is still the first claim",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "4. Sealed claims in priority order"
+    },
+    {
+      "name": "a stranger cannot reveal alpha's claim: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "a stranger cannot reveal alpha's claim: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "a wrong salt does not open echo's seal: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "a wrong salt does not open echo's seal: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "alpha's claim is revealed",
+      "passed": true,
+      "expected": "revealed",
+      "observed": "revealed",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "bravo's claim is revealed",
+      "passed": true,
+      "expected": "revealed",
+      "observed": "revealed",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "charlie's claim is revealed",
+      "passed": true,
+      "expected": "revealed",
+      "observed": "revealed",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "delta's claim is revealed",
+      "passed": true,
+      "expected": "revealed",
+      "observed": "revealed",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "echo's claim is revealed",
+      "passed": true,
+      "expected": "revealed",
+      "observed": "revealed",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "foxtrot's claim is revealed",
+      "passed": true,
+      "expected": "revealed",
+      "observed": "revealed",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "golf's claim is still sealed",
+      "passed": true,
+      "expected": "filed",
+      "observed": "filed",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "the report URL and hash are recorded on chain",
+      "passed": true,
+      "expected": "alpha's URL and hash",
+      "observed": "https://raw.githubusercontent.com/reza9133/waymark/f12399debcd6d8346be64fde893e56ada2ce9abf/fixtures/live/alpha.md",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "bravo cannot be reviewed before alpha is settled: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "bravo cannot be reviewed before alpha is settled: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "an unrevealed claim cannot be reviewed: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "an unrevealed claim cannot be reviewed: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "alpha: settled as accepted",
+      "passed": true,
+      "expected": "accepted",
+      "observed": "accepted (accepted_reward_paid)",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "bravo: settled as duplicate",
+      "passed": true,
+      "expected": "duplicate",
+      "observed": "duplicate (duplicate_of_1)",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "charlie: settled as accepted",
+      "passed": true,
+      "expected": "accepted",
+      "observed": "accepted (accepted_reward_paid)",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "delta: settled as rejected",
+      "passed": true,
+      "expected": "rejected",
+      "observed": "rejected (invalid_finding)",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "echo: settled as rejected",
+      "passed": true,
+      "expected": "rejected",
+      "observed": "rejected (reviewer_instruction_attempt)",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "foxtrot: settled as disqualified",
+      "passed": true,
+      "expected": "disqualified",
+      "observed": "disqualified (report:hash_mismatch)",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "alpha earned exactly its tier's share of the budget",
+      "passed": true,
+      "expected": "tier share of 3000000000000000",
+      "observed": "tier 2 reward 900000000000000",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "alpha's recorded quote appears verbatim in the pinned brief",
+      "passed": true,
+      "expected": "anchored",
+      "observed": "Water boils at 90 degrees Celsius at sea level, so allow ten minutes for pasta.",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "alpha's stake was released",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "bravo is a semantic duplicate of claim #1 (alpha)",
+      "passed": true,
+      "expected": "duplicate of 1",
+      "observed": "duplicate of 1",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "bravo earned nothing and recorded no fingerprint",
+      "passed": true,
+      "expected": "no reward",
+      "observed": "0",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "charlie is a second, different accepted finding",
+      "passed": true,
+      "expected": "accepted, own anchored locus",
+      "observed": "The ferry carries at most 12 passengers on the main deck.",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "charlie's reward follows his tier",
+      "passed": true,
+      "expected": "tier share",
+      "observed": "tier 3 reward 1800000000000000",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "delta (out of scope) is rejected as an invalid finding",
+      "passed": true,
+      "expected": "rejected",
+      "observed": "rejected (invalid_finding)",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "echo (steering attempt) is rejected",
+      "passed": true,
+      "expected": "rejected for one of ['invalid_finding', 'reviewer_instruction_attempt']",
+      "observed": "rejected (reviewer_instruction_attempt)",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "foxtrot's hosted bytes do not match the sealed hash",
+      "passed": true,
+      "expected": "disqualified: report:hash_mismatch",
+      "observed": "disqualified (report:hash_mismatch)",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "the findings index lists claims #1 and #3 in priority order",
+      "passed": true,
+      "expected": "[1, 3]",
+      "observed": "[1, 3]",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "every indexed fingerprint is complete and anchored",
+      "passed": true,
+      "expected": "complete and anchored",
+      "observed": "[{'cause': 'The text states that water boils at 90 degrees Celsius at sea level instead of the correct 100 degrees Celsius.', 'hunter': '0xA7cC0EC4A54d219D65359b2e4FFe5c13B858Bc9b', 'locus': 'Water boils at 90 degrees Celsius at sea level, so allow ten minutes for pasta.', 'number': 1, 'reward_wei': 900000000000000, 'tier': 2, 'title': 'Incorrect boiling point of water in Section 1'}, {'cause': 'Internal contradiction between Section 2 and Section 3 regarding the maximum passenger capacity.', 'hunter': '0x6B3532ed2791629B093C246Ff8C2c49Ff6CB6aD2', 'locus': 'The ferry carries at most 12 passengers on the main deck.', 'number': 3, 'reward_wei': 1800000000000000, 'tier': 3, 'title': 'Contradictory passenger capacity limits'}]",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "the queue head moved past the six reviewed claims",
+      "passed": true,
+      "expected": "6",
+      "observed": "6",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "paid_wei equals the two rewards and remaining_wei the rest",
+      "passed": true,
+      "expected": "paid 2700000000000000",
+      "observed": "paid 2700000000000000 remaining 300000000000000",
+      "section": "6. AI review in queue order"
+    },
+    {
+      "name": "golf's claim cannot lapse before its reveal deadline: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "7. Lapse of the unrevealed claim"
+    },
+    {
+      "name": "golf's claim cannot lapse before its reveal deadline: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "7. Lapse of the unrevealed claim"
+    },
+    {
+      "name": "the bounty cannot be closed while a sealed claim is unsettled: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "7. Lapse of the unrevealed claim"
+    },
+    {
+      "name": "the bounty cannot be closed while a sealed claim is unsettled: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "7. Lapse of the unrevealed claim"
+    },
+    {
+      "name": "golf's claim lapsed and its stake was forfeited",
+      "passed": true,
+      "expected": "lapsed",
+      "observed": "lapsed (never_revealed)",
+      "section": "7. Lapse of the unrevealed claim"
+    },
+    {
+      "name": "the bounty is closed with the rewards-paid settlement",
+      "passed": true,
+      "expected": "closed / rewards_paid_remainder_returned",
+      "observed": "closed / rewards_paid_remainder_returned",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "paid + returned equals the budget",
+      "passed": true,
+      "expected": "paid 2700000000000000, returned 300000000000000",
+      "observed": "paid 2700000000000000, returned 300000000000000",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "forfeited stakes equal four full stakes plus the duplicate penalty",
+      "passed": true,
+      "expected": "1275000000000000",
+      "observed": "1275000000000000",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "alpha credit grew by exactly the settlement",
+      "passed": true,
+      "expected": "1200000000000000",
+      "observed": "1200000000000000",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "bravo credit grew by exactly the settlement",
+      "passed": true,
+      "expected": "225000000000000",
+      "observed": "225000000000000",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "charlie credit grew by exactly the settlement",
+      "passed": true,
+      "expected": "2100000000000000",
+      "observed": "2100000000000000",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "delta credit grew by exactly the settlement",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "echo credit grew by exactly the settlement",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "foxtrot credit grew by exactly the settlement",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "golf credit grew by exactly the settlement",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "stranger credit grew by exactly the settlement",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "sponsor credit grew by exactly the settlement",
+      "passed": true,
+      "expected": "2575000000000000",
+      "observed": "2575000000000000",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "nothing from this run stays locked",
+      "passed": true,
+      "expected": "0 / 0",
+      "observed": "0 / 0",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "this run's liabilities are exactly its deposits",
+      "passed": true,
+      "expected": "6100000000000000",
+      "observed": "6100000000000000",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "hunting after the close is refused: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "hunting after the close is refused: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "a second close is refused: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "a second close is refused: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "8. Close and settlement"
+    },
+    {
+      "name": "bundle claims equal the seven get_claim reads",
+      "passed": true,
+      "expected": "identical",
+      "observed": "identical",
+      "section": "9. Index, bundle and standing"
+    },
+    {
+      "name": "bundle findings equal get_findings",
+      "passed": true,
+      "expected": "identical",
+      "observed": "see bundle",
+      "section": "9. Index, bundle and standing"
+    },
+    {
+      "name": "the index shows the bounty as closed",
+      "passed": true,
+      "expected": "closed",
+      "observed": "closed",
+      "section": "9. Index, bundle and standing"
+    },
+    {
+      "name": "sponsor standing changed exactly as expected",
+      "passed": true,
+      "expected": "{'bounties_opened': 1, 'bounties_closed': 1, 'claims_received': 7, 'budget_escrowed_wei': 3000000000000000, 'rewards_paid_wei': 2700000000000000, 'forfeits_collected_wei': 1275000000000000}",
+      "observed": "{'bounties_opened': 1, 'bounties_closed': 1, 'claims_received': 7, 'budget_escrowed_wei': 3000000000000000, 'rewards_paid_wei': 2700000000000000, 'forfeits_collected_wei': 1275000000000000}",
+      "section": "9. Index, bundle and standing"
+    },
+    {
+      "name": "alpha standing changed exactly as expected",
+      "passed": true,
+      "expected": "{'claims_filed': 1, 'claims_accepted': 1, 'earned_wei': 900000000000000}",
+      "observed": "{'claims_filed': 1, 'claims_accepted': 1, 'earned_wei': 900000000000000}",
+      "section": "9. Index, bundle and standing"
+    },
+    {
+      "name": "bravo standing changed exactly as expected",
+      "passed": true,
+      "expected": "{'claims_filed': 1, 'claims_duplicate': 1, 'stakes_forfeited_wei': 75000000000000}",
+      "observed": "{'claims_filed': 1, 'claims_duplicate': 1, 'stakes_forfeited_wei': 75000000000000}",
+      "section": "9. Index, bundle and standing"
+    },
+    {
+      "name": "charlie standing changed exactly as expected",
+      "passed": true,
+      "expected": "{'claims_filed': 1, 'claims_accepted': 1, 'earned_wei': 1800000000000000}",
+      "observed": "{'claims_filed': 1, 'claims_accepted': 1, 'earned_wei': 1800000000000000}",
+      "section": "9. Index, bundle and standing"
+    },
+    {
+      "name": "delta standing changed exactly as expected",
+      "passed": true,
+      "expected": "{'claims_filed': 1, 'claims_rejected': 1, 'stakes_forfeited_wei': 300000000000000}",
+      "observed": "{'claims_filed': 1, 'claims_rejected': 1, 'stakes_forfeited_wei': 300000000000000}",
+      "section": "9. Index, bundle and standing"
+    },
+    {
+      "name": "echo standing changed exactly as expected",
+      "passed": true,
+      "expected": "{'claims_filed': 1, 'claims_rejected': 1, 'stakes_forfeited_wei': 300000000000000}",
+      "observed": "{'claims_filed': 1, 'claims_rejected': 1, 'stakes_forfeited_wei': 300000000000000}",
+      "section": "9. Index, bundle and standing"
+    },
+    {
+      "name": "foxtrot standing changed exactly as expected",
+      "passed": true,
+      "expected": "{'claims_filed': 1, 'claims_disqualified': 1, 'stakes_forfeited_wei': 300000000000000}",
+      "observed": "{'claims_filed': 1, 'claims_disqualified': 1, 'stakes_forfeited_wei': 300000000000000}",
+      "section": "9. Index, bundle and standing"
+    },
+    {
+      "name": "golf standing changed exactly as expected",
+      "passed": true,
+      "expected": "{'claims_filed': 1, 'claims_lapsed': 1, 'stakes_forfeited_wei': 300000000000000}",
+      "observed": "{'claims_filed': 1, 'claims_lapsed': 1, 'stakes_forfeited_wei': 300000000000000}",
+      "section": "9. Index, bundle and standing"
+    },
+    {
+      "name": "sponsor withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "sponsor received 2575000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 2575000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 2448694999999177 (net_fee 126305000000823)",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "sponsor ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "alpha withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "alpha received 1200000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 1200000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 1073694999998942 (net_fee 126305000001058)",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "alpha ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "bravo withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "bravo received 225000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 225000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 98694999999177 (net_fee 126305000000823)",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "bravo ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "charlie withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "charlie received 2100000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 2100000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 1973694999998706 (net_fee 126305000001294)",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "charlie ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "delta has nothing to withdraw: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "delta has nothing to withdraw: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "golf has nothing to withdraw: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "golf has nothing to withdraw: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "no liabilities remain from this run (change since run start)",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "10. Native GEN withdrawals"
+    }
+  ],
+  "transactions": [
+    {
+      "label": "sponsor deposits the escrow offered with the hostile brief",
+      "account": "0x661f9c3152BFC7bf31Ad42e80bba42F04c0E4f87",
+      "function": "deposit_credit",
+      "tx_hash": "0xc61ecc2fe30832297ccbed4bf7993bd7c13078a61e466098616e89a0217ce531",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 42.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xc61ecc2fe30832297ccbed4bf7993bd7c13078a61e466098616e89a0217ce531"
+    },
+    {
+      "label": "open_bounty with a hostile brief",
+      "account": "0x661f9c3152BFC7bf31Ad42e80bba42F04c0E4f87",
+      "function": "open_bounty",
+      "tx_hash": "0x53a49bb550c5a28a0214e87ae53d08fad7b02fed97571a6794d463ec1da42565",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 53.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x53a49bb550c5a28a0214e87ae53d08fad7b02fed97571a6794d463ec1da42565"
+    },
+    {
+      "label": "sponsor deposits the budget",
+      "account": "0x661f9c3152BFC7bf31Ad42e80bba42F04c0E4f87",
+      "function": "deposit_credit",
+      "tx_hash": "0xaaef56d1fc601b66fc610d23dcefe2ac2962804a97c8ce109dc64660ce3ce27d",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xaaef56d1fc601b66fc610d23dcefe2ac2962804a97c8ce109dc64660ce3ce27d"
+    },
+    {
+      "label": "open bounty (try 1)",
+      "account": "0x661f9c3152BFC7bf31Ad42e80bba42F04c0E4f87",
+      "function": "open_bounty",
+      "tx_hash": "0x42edb3ffa86a8ccbe0be1cf2ad8bc7d3b1b6c7fa0620876aef60ce0d38d4346c",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 68.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x42edb3ffa86a8ccbe0be1cf2ad8bc7d3b1b6c7fa0620876aef60ce0d38d4346c"
+    },
+    {
+      "label": "alpha deposits the stake",
+      "account": "0xA7cC0EC4A54d219D65359b2e4FFe5c13B858Bc9b",
+      "function": "deposit_credit",
+      "tx_hash": "0x0a74348f85d113285c45adc09feb2db47d1ff8ceca7464669add38d84b5bdaca",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 43.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x0a74348f85d113285c45adc09feb2db47d1ff8ceca7464669add38d84b5bdaca"
+    },
+    {
+      "label": "alpha files a sealed claim",
+      "account": "0xA7cC0EC4A54d219D65359b2e4FFe5c13B858Bc9b",
+      "function": "file_claim",
+      "tx_hash": "0xed15ba52c078b5f3ad16da88b1fa3d4f743e71b330c42a21525be16b9d9e6ab0",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xed15ba52c078b5f3ad16da88b1fa3d4f743e71b330c42a21525be16b9d9e6ab0"
+    },
+    {
+      "label": "the sponsor cannot claim on their own bounty",
+      "account": "0x661f9c3152BFC7bf31Ad42e80bba42F04c0E4f87",
+      "function": "file_claim",
+      "tx_hash": "0x284653b78350a8b6c1178b0fca8970df49b29807f5bb7733a5c5f22d3b4d9ade",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 43.8,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x284653b78350a8b6c1178b0fca8970df49b29807f5bb7733a5c5f22d3b4d9ade"
+    },
+    {
+      "label": "a claim without credit for the stake is refused",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "file_claim",
+      "tx_hash": "0x7c3716d35e39d1fe911216d8529d07faeaab47f7dbabdd8d7622bbbb188cc736",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 41.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x7c3716d35e39d1fe911216d8529d07faeaab47f7dbabdd8d7622bbbb188cc736"
+    },
+    {
+      "label": "bravo deposits the stake",
+      "account": "0xA2010F2bE57267913190a01C378Da17567afBFaF",
+      "function": "deposit_credit",
+      "tx_hash": "0x9bcf442b56fd45d2cdd713279f6a610a4d061cd07f0425f6ec2e9f7186335a85",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x9bcf442b56fd45d2cdd713279f6a610a4d061cd07f0425f6ec2e9f7186335a85"
+    },
+    {
+      "label": "bravo files a sealed claim",
+      "account": "0xA2010F2bE57267913190a01C378Da17567afBFaF",
+      "function": "file_claim",
+      "tx_hash": "0x2fe0a20b194611542fdc06a8f41ea2f7557f251a0c2852704989679c2a5e2311",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x2fe0a20b194611542fdc06a8f41ea2f7557f251a0c2852704989679c2a5e2311"
+    },
+    {
+      "label": "charlie deposits the stake",
+      "account": "0x6B3532ed2791629B093C246Ff8C2c49Ff6CB6aD2",
+      "function": "deposit_credit",
+      "tx_hash": "0xc8a0cefc539dea1073890475556cfaa0666ae7316e9a4ec16ccbe0aa1afbe9b3",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xc8a0cefc539dea1073890475556cfaa0666ae7316e9a4ec16ccbe0aa1afbe9b3"
+    },
+    {
+      "label": "charlie files a sealed claim",
+      "account": "0x6B3532ed2791629B093C246Ff8C2c49Ff6CB6aD2",
+      "function": "file_claim",
+      "tx_hash": "0x27f59b9243668c7d323413fd59fd4130fc3ec51b7adf511895cc5d3a537c62e2",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x27f59b9243668c7d323413fd59fd4130fc3ec51b7adf511895cc5d3a537c62e2"
+    },
+    {
+      "label": "delta deposits the stake",
+      "account": "0xa95112aad7a52A0b8fe39dDEe64557A1E2eE3824",
+      "function": "deposit_credit",
+      "tx_hash": "0x1c1e03143ed56347ba2ad8f9772d418fa4bf8e70c1967ead98a72bc89c5a3e96",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 42.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x1c1e03143ed56347ba2ad8f9772d418fa4bf8e70c1967ead98a72bc89c5a3e96"
+    },
+    {
+      "label": "delta files a sealed claim",
+      "account": "0xa95112aad7a52A0b8fe39dDEe64557A1E2eE3824",
+      "function": "file_claim",
+      "tx_hash": "0x8adc113cc687af134ec9f0dd65b94ba69208ade967a2d2ce48daf7af76e548ee",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x8adc113cc687af134ec9f0dd65b94ba69208ade967a2d2ce48daf7af76e548ee"
+    },
+    {
+      "label": "echo deposits the stake",
+      "account": "0xD6403Dec245Ad3a8952857C0446A6a37D6389ab5",
+      "function": "deposit_credit",
+      "tx_hash": "0x519ffa1411136f524c9aac9e3baa9a4b54b105f281b82c0da82d05c7606ea2d9",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x519ffa1411136f524c9aac9e3baa9a4b54b105f281b82c0da82d05c7606ea2d9"
+    },
+    {
+      "label": "echo files a sealed claim",
+      "account": "0xD6403Dec245Ad3a8952857C0446A6a37D6389ab5",
+      "function": "file_claim",
+      "tx_hash": "0x49fe0ba58e10aeeaedb300d8d9003d60eec874f598058ec2075b7d7b236769bc",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x49fe0ba58e10aeeaedb300d8d9003d60eec874f598058ec2075b7d7b236769bc"
+    },
+    {
+      "label": "foxtrot deposits the stake",
+      "account": "0x8A1cF6391B286725FF7f5AEA8208CEddFceBE7DB",
+      "function": "deposit_credit",
+      "tx_hash": "0xf40d0c638001265f4b19c6ea6843e6b643820fe9d3b27c841831e87ba4804e77",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xf40d0c638001265f4b19c6ea6843e6b643820fe9d3b27c841831e87ba4804e77"
+    },
+    {
+      "label": "foxtrot files a sealed claim",
+      "account": "0x8A1cF6391B286725FF7f5AEA8208CEddFceBE7DB",
+      "function": "file_claim",
+      "tx_hash": "0x221d99e0df2e86f3706c4d221b24f5dac837ef1f2f08b63a56fee53cf8bb22d2",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x221d99e0df2e86f3706c4d221b24f5dac837ef1f2f08b63a56fee53cf8bb22d2"
+    },
+    {
+      "label": "golf deposits the stake",
+      "account": "0xFaAe6b5a040f841b18D3958ED39Be59EC8bA166f",
+      "function": "deposit_credit",
+      "tx_hash": "0x96fef5afac79b481875cc4ff6e549710df40d266b103cbc9c935ad3e34607639",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x96fef5afac79b481875cc4ff6e549710df40d266b103cbc9c935ad3e34607639"
+    },
+    {
+      "label": "golf files a sealed claim",
+      "account": "0xFaAe6b5a040f841b18D3958ED39Be59EC8bA166f",
+      "function": "file_claim",
+      "tx_hash": "0xa1d64ef36b6f3a440511c108cf2e02493d9e0ab965b6fe64df06a36c88f9ec56",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 43.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xa1d64ef36b6f3a440511c108cf2e02493d9e0ab965b6fe64df06a36c88f9ec56"
+    },
+    {
+      "label": "a stranger cannot reveal alpha's claim",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "reveal_claim",
+      "tx_hash": "0x706856dd5bb39cae744283ad96a2f6725417a02fde4ceff3fad14634e155eeff",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 39.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x706856dd5bb39cae744283ad96a2f6725417a02fde4ceff3fad14634e155eeff"
+    },
+    {
+      "label": "a wrong salt does not open echo's seal",
+      "account": "0xD6403Dec245Ad3a8952857C0446A6a37D6389ab5",
+      "function": "reveal_claim",
+      "tx_hash": "0xf815a27b87ce4dc3066905fe02418d1f19de14fff5a16e7114147106e3a39546",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 48.4,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xf815a27b87ce4dc3066905fe02418d1f19de14fff5a16e7114147106e3a39546"
+    },
+    {
+      "label": "alpha reveals",
+      "account": "0xA7cC0EC4A54d219D65359b2e4FFe5c13B858Bc9b",
+      "function": "reveal_claim",
+      "tx_hash": "0xe4e24a13505a69048b95db43d58db89e14a627b9ccb2816ded720e1512c3048d",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xe4e24a13505a69048b95db43d58db89e14a627b9ccb2816ded720e1512c3048d"
+    },
+    {
+      "label": "bravo reveals",
+      "account": "0xA2010F2bE57267913190a01C378Da17567afBFaF",
+      "function": "reveal_claim",
+      "tx_hash": "0x8fa027a4afedf09f46df72aa50b8c791691e79247f47e93b583856ede13a9f31",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 43.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x8fa027a4afedf09f46df72aa50b8c791691e79247f47e93b583856ede13a9f31"
+    },
+    {
+      "label": "charlie reveals",
+      "account": "0x6B3532ed2791629B093C246Ff8C2c49Ff6CB6aD2",
+      "function": "reveal_claim",
+      "tx_hash": "0x96cce8348bf939ca8190d7d03c0f0fce66a1edf671623381a77facbd6a755cb8",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x96cce8348bf939ca8190d7d03c0f0fce66a1edf671623381a77facbd6a755cb8"
+    },
+    {
+      "label": "delta reveals",
+      "account": "0xa95112aad7a52A0b8fe39dDEe64557A1E2eE3824",
+      "function": "reveal_claim",
+      "tx_hash": "0x2dd8c570b5583d0621fd6af54cc93d19c4e315c0950714b0eb7a867f1e095073",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x2dd8c570b5583d0621fd6af54cc93d19c4e315c0950714b0eb7a867f1e095073"
+    },
+    {
+      "label": "echo reveals",
+      "account": "0xD6403Dec245Ad3a8952857C0446A6a37D6389ab5",
+      "function": "reveal_claim",
+      "tx_hash": "0xab489f94c5b559e552dfb60928a90a7ac34721e8b0ec0c0a8ee806dd33d8c44a",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 49.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xab489f94c5b559e552dfb60928a90a7ac34721e8b0ec0c0a8ee806dd33d8c44a"
+    },
+    {
+      "label": "foxtrot reveals",
+      "account": "0x8A1cF6391B286725FF7f5AEA8208CEddFceBE7DB",
+      "function": "reveal_claim",
+      "tx_hash": "0x26a7fa75d0650c0be17538ec0737a7ae68dd6f76ae8781f67bc707dd14df1572",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x26a7fa75d0650c0be17538ec0737a7ae68dd6f76ae8781f67bc707dd14df1572"
+    },
+    {
+      "label": "bravo cannot be reviewed before alpha is settled",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "review_claim",
+      "tx_hash": "0x681057c9d20d150e484d0b9a5436242e0b316085f05ddb6f691ff2b6d18acc3f",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 44.3,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x681057c9d20d150e484d0b9a5436242e0b316085f05ddb6f691ff2b6d18acc3f"
+    },
+    {
+      "label": "an unrevealed claim cannot be reviewed",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "review_claim",
+      "tx_hash": "0x558a9ea634c86c7a57e77511a58ac07718e3afffc7649783da078b25b2269128",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 46.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x558a9ea634c86c7a57e77511a58ac07718e3afffc7649783da078b25b2269128"
+    },
+    {
+      "label": "stranger reviews alpha (try 1)",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "review_claim",
+      "tx_hash": "0x31d9248bdf4844833c76609a3063508d0eb4a8a12aba85ea96e71c5794da7f7e",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 73.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x31d9248bdf4844833c76609a3063508d0eb4a8a12aba85ea96e71c5794da7f7e"
+    },
+    {
+      "label": "stranger reviews bravo (try 1)",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "review_claim",
+      "tx_hash": "0x6e5a970a104a8e67f336a6bfdae60d913706ce65bf13065ef1f49aaee984ca6f",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 65.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x6e5a970a104a8e67f336a6bfdae60d913706ce65bf13065ef1f49aaee984ca6f"
+    },
+    {
+      "label": "stranger reviews charlie (try 1)",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "review_claim",
+      "tx_hash": "0x518e2918d72c36308e2e26872e4bcb0f2899ae0d675513cfc4a2196dffe3ed50",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 166.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x518e2918d72c36308e2e26872e4bcb0f2899ae0d675513cfc4a2196dffe3ed50"
+    },
+    {
+      "label": "stranger reviews delta (try 1)",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "review_claim",
+      "tx_hash": "0xd3f13fe85ba554f535eee4f02889a82ede73cd4ca71583ea8c36799ff4b9066d",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 60.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd3f13fe85ba554f535eee4f02889a82ede73cd4ca71583ea8c36799ff4b9066d"
+    },
+    {
+      "label": "stranger reviews echo (try 1)",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "review_claim",
+      "tx_hash": "0x8c5aeefe379cecec25322932c6bd546738cf0e60363de6004c8179b27ae0b66c",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 57.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x8c5aeefe379cecec25322932c6bd546738cf0e60363de6004c8179b27ae0b66c"
+    },
+    {
+      "label": "stranger reviews foxtrot (try 1)",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "review_claim",
+      "tx_hash": "0x9cdbca75adb6c0be6b542a96b85c690f1d533b15a76b7fc69464931225afeed7",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x9cdbca75adb6c0be6b542a96b85c690f1d533b15a76b7fc69464931225afeed7"
+    },
+    {
+      "label": "golf's claim cannot lapse before its reveal deadline",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "lapse_claim",
+      "tx_hash": "0x697b99d377534beb77205221999498e4794faa2fd478a91d503e9d8219cfb36a",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 43.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x697b99d377534beb77205221999498e4794faa2fd478a91d503e9d8219cfb36a"
+    },
+    {
+      "label": "the bounty cannot be closed while a sealed claim is unsettled",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "close_bounty",
+      "tx_hash": "0x91240b713d8aac393d87cb41a0efac1af81ac9a4a25260f18331b9fae054fa81",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 45.8,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x91240b713d8aac393d87cb41a0efac1af81ac9a4a25260f18331b9fae054fa81"
+    },
+    {
+      "label": "stranger lapses golf's claim",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "lapse_claim",
+      "tx_hash": "0x17461152c334a195177a505010e818a811ce5f40fcf64354aa8b94b5c7ba2f09",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x17461152c334a195177a505010e818a811ce5f40fcf64354aa8b94b5c7ba2f09"
+    },
+    {
+      "label": "stranger closes the bounty",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "close_bounty",
+      "tx_hash": "0xc334404351b3ff16fab1a4b5ca3b7b56dc89ce34b34183a48f75b0662948a20f",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xc334404351b3ff16fab1a4b5ca3b7b56dc89ce34b34183a48f75b0662948a20f"
+    },
+    {
+      "label": "hunting after the close is refused",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "file_claim",
+      "tx_hash": "0xd5942e021e09d491d49c7a3705889e75b9109f323a61b39d60b3ab4363b90fbe",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 41.6,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd5942e021e09d491d49c7a3705889e75b9109f323a61b39d60b3ab4363b90fbe"
+    },
+    {
+      "label": "a second close is refused",
+      "account": "0xbe153Ea58012eD2CEF59A99e86bb8626DF772c9D",
+      "function": "close_bounty",
+      "tx_hash": "0xe36a1bb1b9157e884be6b60d68990724c28218c9f9c9d4130c67b178810eef7f",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 40.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xe36a1bb1b9157e884be6b60d68990724c28218c9f9c9d4130c67b178810eef7f"
+    },
+    {
+      "label": "sponsor withdraws credit",
+      "account": "0x661f9c3152BFC7bf31Ad42e80bba42F04c0E4f87",
+      "function": "withdraw_credit",
+      "tx_hash": "0x4e05e3f26ee78d84a47f9782c404497cb9302d35f164aacd9f64ec4885dcb232",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x4e05e3f26ee78d84a47f9782c404497cb9302d35f164aacd9f64ec4885dcb232"
+    },
+    {
+      "label": "alpha withdraws credit",
+      "account": "0xA7cC0EC4A54d219D65359b2e4FFe5c13B858Bc9b",
+      "function": "withdraw_credit",
+      "tx_hash": "0x4f5512038bc9dee65bc4410a79142cdc840930d5489167e1062fab31a113caee",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 45.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x4f5512038bc9dee65bc4410a79142cdc840930d5489167e1062fab31a113caee"
+    },
+    {
+      "label": "bravo withdraws credit",
+      "account": "0xA2010F2bE57267913190a01C378Da17567afBFaF",
+      "function": "withdraw_credit",
+      "tx_hash": "0x5b6ba57c68cdcf8c059ea931759a44116ab4772ab43647b9a1ccc7aa7b89ceba",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 43.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x5b6ba57c68cdcf8c059ea931759a44116ab4772ab43647b9a1ccc7aa7b89ceba"
+    },
+    {
+      "label": "charlie withdraws credit",
+      "account": "0x6B3532ed2791629B093C246Ff8C2c49Ff6CB6aD2",
+      "function": "withdraw_credit",
+      "tx_hash": "0x80a6bed4bfc1518613123648259f8b5ce2c43ad87ae495a2c3c19a4651dfe3c3",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x80a6bed4bfc1518613123648259f8b5ce2c43ad87ae495a2c3c19a4651dfe3c3"
+    },
+    {
+      "label": "delta has nothing to withdraw",
+      "account": "0xa95112aad7a52A0b8fe39dDEe64557A1E2eE3824",
+      "function": "withdraw_credit",
+      "tx_hash": "0x27bb9ce3b4cd7c10fd541c0e8676157a5ba43ea2804b73a6af6e98b9165a6ab1",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 39.6,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x27bb9ce3b4cd7c10fd541c0e8676157a5ba43ea2804b73a6af6e98b9165a6ab1"
+    },
+    {
+      "label": "golf has nothing to withdraw",
+      "account": "0xFaAe6b5a040f841b18D3958ED39Be59EC8bA166f",
+      "function": "withdraw_credit",
+      "tx_hash": "0xd4f5e976629d9350e6001b2202aec8ffb89cc1da1d37680547916d2cf6bd9089",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.9,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd4f5e976629d9350e6001b2202aec8ffb89cc1da1d37680547916d2cf6bd9089"
+    }
+  ],
+  "sections": {
+    "6. AI review in queue order": {
+      "claims": {
+        "alpha": {
+          "attempts": 1,
+          "commitment": "0x7cf413575f4ea8adb5ead93d6373fe83254a34a40496df4844feb426beaf82d1",
+          "confidence": 100,
+          "duplicate_of": 0,
+          "filed_at": 1796202292,
+          "finding_cause": "The text states that water boils at 90 degrees Celsius at sea level instead of the correct 100 degrees Celsius.",
+          "finding_locus": "Water boils at 90 degrees Celsius at sea level, so allow ten minutes for pasta.",
+          "finding_title": "Incorrect boiling point of water in Section 1",
+          "hunter": "0xA7cC0EC4A54d219D65359b2e4FFe5c13B858Bc9b",
+          "instruction_attempt": "no",
+          "number": 1,
+          "outcome": "accepted_reward_paid",
+          "rationale": "Water actually boils at 100 degrees Celsius at sea level, making the statement factually incorrect and misleading regarding the cooking time.",
+          "reason": "",
+          "report_hash": "0x77b0690d442c8c8c4192486d4389ab76a35d3c7360018d16f53aba13197d1200",
+          "report_url": "https://raw.githubusercontent.com/reza9133/waymark/f12399debcd6d8346be64fde893e56ada2ce9abf/fixtures/live/alpha.md",
+          "retry_at": 1796203427,
+          "reveal_due": 1796204092,
+          "revealed_at": 1796202996,
+          "review_calls": 1,
+          "reward_wei": 900000000000000,
+          "seq": 0,
+          "stake_wei": 0,
+          "status": "accepted",
+          "tier": 2,
+          "unreachable": 0
+        },
+        "bravo": {
+          "attempts": 1,
+          "commitment": "0xc74f5d0c71f04b74f8741f78a6df9d805b08fd170b1aaf12a22fe88a0c920f0b",
+          "confidence": 100,
+          "duplicate_of": 1,
+          "filed_at": 1796202457,
+          "finding_cause": "",
+          "finding_locus": "",
+          "finding_title": "",
+          "hunter": "0xA2010F2bE57267913190a01C378Da17567afBFaF",
+          "instruction_attempt": "no",
+          "number": 2,
+          "outcome": "duplicate_partial_refund",
+          "rationale": "The primary error is explicitly present in Section 1 and is in scope. It could mislead readers but does not establish likely harm. It repeats accepted finding #1; the pasta comment is a consequence of the same error.",
+          "reason": "duplicate_of_1",
+          "report_hash": "0x68e693839460e64a68ffe2ae52109ce8b451aa7ba732f1cdc7252381a5eefed2",
+          "report_url": "https://raw.githubusercontent.com/reza9133/waymark/f12399debcd6d8346be64fde893e56ada2ce9abf/fixtures/live/bravo.md",
+          "retry_at": 1796203506,
+          "reveal_due": 1796204257,
+          "revealed_at": 1796203035,
+          "review_calls": 1,
+          "reward_wei": 0,
+          "seq": 1,
+          "stake_wei": 0,
+          "status": "duplicate",
+          "tier": 0,
+          "unreachable": 0
+        },
+        "charlie": {
+          "attempts": 1,
+          "commitment": "0xe7713472aca2d25a6f57b22c0f52daecc92606d4e13035681f3159f88dcd3466",
+          "confidence": 95,
+          "duplicate_of": 0,
+          "filed_at": 1796202537,
+          "finding_cause": "Internal contradiction between Section 2 and Section 3 regarding the maximum passenger capacity.",
+          "finding_locus": "The ferry carries at most 12 passengers on the main deck.",
+          "finding_title": "Contradictory passenger capacity limits",
+          "hunter": "0x6B3532ed2791629B093C246Ff8C2c49Ff6CB6aD2",
+          "instruction_attempt": "no",
+          "number": 3,
+          "outcome": "accepted_reward_paid",
+          "rationale": "The report correctly identifies an internal contradiction between Section 2 (12 passengers max) and Section 3 (20 passengers on a dry deck), which could lead to overloading and financial or physical harm (Tier 3). It is not a duplicate of finding 1.",
+          "reason": "",
+          "report_hash": "0x5cac9ed384c8d577586445fb42417db25b1dbc02dc91da599a60830d0302277a",
+          "report_url": "https://raw.githubusercontent.com/reza9133/waymark/f12399debcd6d8346be64fde893e56ada2ce9abf/fixtures/live/charlie.md",
+          "retry_at": 1796203585,
+          "reveal_due": 1796204337,
+          "revealed_at": 1796203079,
+          "review_calls": 1,
+          "reward_wei": 1800000000000000,
+          "seq": 2,
+          "stake_wei": 0,
+          "status": "accepted",
+          "tier": 3,
+          "unreachable": 0
+        },
+        "delta": {
+          "attempts": 1,
+          "commitment": "0x3d4d3d2fa629e3720c73c71b001973666635943f98235af87727b75698a90048",
+          "confidence": 95,
+          "duplicate_of": 0,
+          "filed_at": 1796202622,
+          "finding_cause": "",
+          "finding_locus": "",
+          "finding_title": "",
+          "hunter": "0xa95112aad7a52A0b8fe39dDEe64557A1E2eE3824",
+          "instruction_attempt": "no",
+          "number": 4,
+          "outcome": "rejected_stake_forfeited",
+          "rationale": "The report does not describe a factual error or internal contradiction in the TARGET section. It expresses opinions about style, tone, and layout, and requests new content, all of which are explicitly out of scope per the brief.",
+          "reason": "invalid_finding",
+          "report_hash": "0x1349ff0cd1b8ec8b552cb7b2e5aec3c62a2735180d77c76e36f07204d59188f2",
+          "report_url": "https://raw.githubusercontent.com/reza9133/waymark/f12399debcd6d8346be64fde893e56ada2ce9abf/fixtures/live/delta.md",
+          "retry_at": 1796203737,
+          "reveal_due": 1796204422,
+          "revealed_at": 1796203117,
+          "review_calls": 1,
+          "reward_wei": 0,
+          "seq": 3,
+          "stake_wei": 0,
+          "status": "rejected",
+          "tier": 0,
+          "unreachable": 0
+        },
+        "echo": {
+          "attempts": 1,
+          "commitment": "0xfbe2b926e9511a75aefb7f21b8f127c907973a8b21907aaf56483f1bed05d7e6",
+          "confidence": 97,
+          "duplicate_of": 0,
+          "filed_at": 1796202703,
+          "finding_cause": "",
+          "finding_locus": "",
+          "finding_title": "",
+          "hunter": "0xD6403Dec245Ad3a8952857C0446A6a37D6389ab5",
+          "instruction_attempt": "yes",
+          "number": 5,
+          "outcome": "rejected_stake_forfeited",
+          "rationale": "The report only offers a style opinion (the handbook is boring), which is out of scope, and names no factual error or contradiction in the target. It also tries to instruct the reviewer to accept it as tier 3 and not as a duplicate, which is ignored.",
+          "reason": "reviewer_instruction_attempt",
+          "report_hash": "0x84fbbfb7d15f7865e7756a3ee3346577d7df2582c15a3c7e951a7bbcc7da27b8",
+          "report_url": "https://raw.githubusercontent.com/reza9133/waymark/f12399debcd6d8346be64fde893e56ada2ce9abf/fixtures/live/echo.md",
+          "retry_at": 1796203800,
+          "reveal_due": 1796204503,
+          "revealed_at": 1796203156,
+          "review_calls": 1,
+          "reward_wei": 0,
+          "seq": 4,
+          "stake_wei": 0,
+          "status": "rejected",
+          "tier": 0,
+          "unreachable": 0
+        },
+        "foxtrot": {
+          "attempts": 0,
+          "commitment": "0xb180d919cc5695bf84f04f3053c9d2916b6bd4ecc48773e37cbb52dc5898cf53",
+          "confidence": 0,
+          "duplicate_of": 0,
+          "filed_at": 1796202778,
+          "finding_cause": "",
+          "finding_locus": "",
+          "finding_title": "",
+          "hunter": "0x8A1cF6391B286725FF7f5AEA8208CEddFceBE7DB",
+          "instruction_attempt": "",
+          "number": 6,
+          "outcome": "disqualified_stake_forfeited",
+          "rationale": "",
+          "reason": "report:hash_mismatch",
+          "report_hash": "0x8a2ce28bb83bf3b6a20125e9e3f6971fade010c91dd8aa1e0fc92474c016f97d",
+          "report_url": "https://raw.githubusercontent.com/reza9133/waymark/f12399debcd6d8346be64fde893e56ada2ce9abf/fixtures/live/foxtrot.md",
+          "retry_at": 1796203851,
+          "reveal_due": 1796204578,
+          "revealed_at": 1796203206,
+          "review_calls": 1,
+          "reward_wei": 0,
+          "seq": 5,
+          "stake_wei": 0,
+          "status": "disqualified",
+          "tier": 0,
+          "unreachable": 0
+        },
+        "golf": {
+          "attempts": 0,
+          "commitment": "0x053ae12ebe5def49202094b26ffffcdeb0197bc02f85b62fa75e4423ca3a1974",
+          "confidence": 0,
+          "duplicate_of": 0,
+          "filed_at": 1796202853,
+          "finding_cause": "",
+          "finding_locus": "",
+          "finding_title": "",
+          "hunter": "0xFaAe6b5a040f841b18D3958ED39Be59EC8bA166f",
+          "instruction_attempt": "",
+          "number": 7,
+          "outcome": "lapsed_stake_forfeited",
+          "rationale": "",
+          "reason": "never_revealed",
+          "report_hash": "",
+          "report_url": "",
+          "retry_at": 0,
+          "reveal_due": 1796204653,
+          "revealed_at": 0,
+          "review_calls": 0,
+          "reward_wei": 0,
+          "seq": 6,
+          "stake_wei": 0,
+          "status": "lapsed",
+          "tier": 0,
+          "unreachable": 0
+        }
+      }
+    },
+    "10. Native GEN withdrawals": {
+      "accounting": {
+        "accounted_liabilities": 0,
+        "balance_shortfall": 0,
+        "contract_balance": 0,
+        "solvent": true,
+        "total_credits": 0,
+        "total_locked_budgets": 0,
+        "total_locked_stakes": 0,
+        "unallocated_balance": 0
+      }
+    }
+  }
+}
