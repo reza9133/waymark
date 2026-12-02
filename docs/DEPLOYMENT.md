@@ -93,3 +93,12 @@ fixture byte for byte, and the findings index must list claims #1 and #3. Real L
 probabilistic: a failed *semantic* check is a finding to inspect (read the rationale in the
 report), not automatically a contract bug. A claim whose assessment is inconclusive is retried
 up to four times with the contract's cool-down.
+
+## Deployment record, v0.4.0
+
+| Field | Value |
+| --- | --- |
+| Version | 0.4.0 |
+| Address | [`0xA2C4A31C03CB6a497D0c0EE369BC6a27193596b7`](https://explorer-studio.genlayer.com/address/0xA2C4A31C03CB6a497D0c0EE369BC6a27193596b7) |
+| Source SHA-256 | `03a23a8499d6f52ec272db277e2646fabd38511ae8ddb2b41aa3aacb9a9b2c38` |
+| Live report | [`reports/live-e2e-20261202T095401Z.md`](../reports/live-e2e-20261202T095401Z.md) (122/122 checks passed) |
