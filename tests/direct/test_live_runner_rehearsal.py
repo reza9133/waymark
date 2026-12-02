@@ -198,7 +198,7 @@ def test_main_writes_a_report_and_exits_zero(rehearsal):
     assert len(reports) == 1
     text = reports[0].read_text()
     assert text.startswith("# Waymark live end-to-end report - PASS")
-    assert "contract_version: `0.1.0`" in text
+    assert "contract_version: `0.4.0`" in text
     assert "## What the validators decided" in text and "| bravo | duplicate |" in text
     payload = json.loads(next((tmp_path / "reports").glob("live-e2e-*.json")).read_text())
     assert payload["failed"] == 0 and payload["passed"] >= 90
@@ -241,7 +241,7 @@ def test_a_contract_without_the_ai_features_fails_the_feature_gate(rehearsal):
     assert code == 1
     text = next((tmp_path / "reports").glob("live-e2e-*.md")).read_text()
     assert text.startswith("# Waymark live end-to-end report - FAIL")
-    assert "contract is v0.1.x with every AI feature" in text
+    assert "contract is v0.4.x with every AI feature" in text
 
 
 def test_a_foreign_contract_is_refused(rehearsal):

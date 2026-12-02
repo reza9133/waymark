@@ -28,7 +28,7 @@ if SOURCES != [CONTRACT]:
 raw = CONTRACT.read_bytes()
 source = raw.decode("utf-8")
 lines = source.splitlines()
-GENVM_HEADER = "# v0.4.0"  # the GenVM contract-language tag; it is NOT the contract's own version
+GENVM_HEADER = "# v0.4.0"  # the GenVM contract-language tag; the contract's VERSION is kept equal to it
 version_match = re.search(r'^VERSION\s*=\s*"(\d+\.\d+\.\d+)"\s*$', source, re.MULTILINE)
 if not version_match:
     raise SystemExit("contracts/waymark.py must define VERSION = \"x.y.z\"")

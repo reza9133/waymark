@@ -82,7 +82,7 @@ def test_standing_is_zero_for_strangers_and_tracks_both_roles(direct_vm, direct_
 def test_info_describes_the_contract(direct_vm, direct_deploy):
     contract = deploy(direct_vm, direct_deploy)
     info = contract.get_info()
-    assert info["name"] == "Waymark" and info["version"] == "0.1.0"
+    assert info["name"] == "Waymark" and info["version"] == "0.4.0"
     assert info["minimum_confidence"] == 80 and info["max_claims_limit"] == 16
     assert info["duplicate_forfeit_bps"] == 2500
     assert {"ai_brief_audit", "semantic_dedup", "ai_findings_index"} <= set(info["features"])

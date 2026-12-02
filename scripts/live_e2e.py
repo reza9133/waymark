@@ -1304,10 +1304,10 @@ def main(argv: list[str] | None = None, chain_factory: Callable | None = None) -
                      "Waymark", info.get("name"))
         report.environment["contract_version"] = info.get("version")
         features = list(info.get("features") or [])
-        report.check("0. Preflight", "contract is v0.1.x with every AI feature",
-                     str(info.get("version", "")).startswith("0.1.")
+        report.check("0. Preflight", "contract is v0.4.x with every AI feature",
+                     str(info.get("version", "")).startswith("0.4.")
                      and all(f in features for f in REQUIRED_FEATURES),
-                     f"0.1.x with {REQUIRED_FEATURES}", f"{info.get('version')} with {features}")
+                     f"0.4.x with {REQUIRED_FEATURES}", f"{info.get('version')} with {features}")
         if args.check_only:
             scenario = Scenario(chain, report, fixtures, state, args.hunt_seconds, args.reveal_seconds,
                                 state_path)

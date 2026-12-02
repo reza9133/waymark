@@ -175,6 +175,9 @@ artifacts/waymark.abi.json    generated ABI
   output, each re-checking every invariant after every step.
 * **Live-runner rehearsal**: the unmodified `live_e2e.py` Scenario is executed against the real
   contract in Direct Mode, with a validator run after every consensus step.
+* **Live-runner chain layer**: `GenLayerChain` against a fake genlayer-py client (checked against the
+  real 0.19.0 signatures): fee estimation and its fallback, deployment, `HTTP 429` retries, request
+  spacing and the 1 GEN fee buffer on every test account.
 
 ## Honest limits
 

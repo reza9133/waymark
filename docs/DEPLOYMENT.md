@@ -25,7 +25,7 @@ below as the real verification.
 * The first line must be `# v0.4.0` and the second the v0.4 runner pin
   `py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0`. The legacy v0.2 hash is
   rejected with `invalid_contract malformed_runner`. (`# v0.4.0` is the GenVM language tag; the
-  contract's own version is `VERSION = "0.1.0"` and is unrelated.)
+  contract's own `VERSION = "0.4.0"` is kept equal to it, and `get_info` reports that version.)
 * GenVM v0.4 API: `gl.vm.run_nondet(leader_fn, validator_fn)` (there is no `run_nondet_unsafe`),
   no `__receive__` (Waymark takes native GEN through the payable `deposit_credit`), and no
   `@gl.public` on dunder methods.

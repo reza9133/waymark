@@ -49,7 +49,7 @@ import genlayer as gl
 from genlayer import Address, u16, u32, u256
 
 
-VERSION = "0.1.0"
+VERSION = "0.4.0"
 
 # Bounty states
 OPEN = "open"
