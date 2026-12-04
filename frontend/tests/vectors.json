@@ -1,0 +1,20 @@
+[
+ {
+  "sponsor": "0xA2C4A31C03CB6a497D0c0EE369BC6a27193596b7",
+  "bounty": "errata-01",
+  "hunter": "0x1111111111111111111111111111111111111111",
+  "report": "Report one: the handbook says 14 knots in §2 but 12 in §5.\n",
+  "salt": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345678",
+  "report_hash": "0x2b9861b8c386e8d9e1480df6ae3962c1624eae493d24d11792e851f20d57dbb4",
+  "commitment": "0x69cd951f1053ad8620fc914f72bc0b1dc3839888e7945013d6c35805ca14c3de"
+ },
+ {
+  "sponsor": "0xA2C4A31C03CB6a497D0c0EE369BC6a27193596b7",
+  "bounty": "Bounty_9.x",
+  "hunter": "0xAbCdEf0123456789aBcDeF0123456789AbCdEf01",
+  "report": "Ünïcödé — report ✓ with émoji 🚢\n",
+  "salt": "salt_with-allowed.chars~1234",
+  "report_hash": "0xe8f1fc2dbca41424b0ce1ae09636edc21ce15d71d264f1aa179ca0b13235b8ac",
+  "commitment": "0x75be3be34eba46c732dcc7be43bc4670aa78d519e2011d6c4540e04da115be2d"
+ }
+]

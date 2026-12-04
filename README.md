@@ -191,3 +191,12 @@ artifacts/waymark.abi.json    generated ABI
   the world.
 
 License: MIT.
+
+---
+
+## Frontend
+
+A multi-page web app for the deployed contract lives in [`frontend/`](frontend/) (Vite + React, EIP-6963 wallets,
+`genlayer-js`, documentation pages, practice mode and a recorded demo). See [`frontend/README.md`](frontend/README.md).
+
+Cloudflare Pages: root directory `frontend`, build command `npm run build`, output directory `dist`.
