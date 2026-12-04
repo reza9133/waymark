@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { PageHead } from "../components/ui.jsx";
+import DemoPlayer from "../components/DemoPlayer.jsx";
 import { useApp } from "../lib/app.jsx";
 import { useTitle } from "../lib/hooks.js";
 
@@ -29,7 +30,7 @@ export default function Demo() {
     fetch("/demo/waymark-demo-chapters.json").then((r) => (r.ok ? r.json() : Promise.reject())).then((j) => Array.isArray(j) && j.length && setChapters(j)).catch(() => {});
   }, []);
   const active = chapters.reduce((a, c, i) => (now >= c[0] ? i : a), 0);
-  const seek = (t) => { const v = ref.current; if (!v) return; v.currentTime = t; v.play().catch(() => {}); };
+  const seek = (t) => ref.current?.seek(t);
 
   return (
     <>
@@ -37,12 +38,7 @@ export default function Demo() {
       <div className="wrap pagebody">
         <div className="demo-grid">
           <div>
-            <div className="videoframe">
-              <video ref={ref} controls preload="metadata" poster="/demo/waymark-demo-poster.jpg" playsInline onTimeUpdate={(e) => setNow(e.currentTarget.currentTime)} data-testid="demo-video">
-                <source src="/demo/waymark-demo.mp4" type="video/mp4" />
-                Your browser does not support HTML video. <a href="/demo/waymark-demo.mp4">Download the demo</a>.
-              </video>
-            </div>
+            <DemoPlayer ref={ref} onTime={setNow} />
             <div className="notice warn small" style={{ marginTop: 16 }}>
               <div><b>Recorded in practice mode.</b> The video uses the simulated ledger and a demo wallet so that no real transactions are needed. The wallet connection, network switch and every screen are the real application; verdicts come from a keyword simulation, not GenLayer validators.</div>
             </div>

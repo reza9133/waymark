@@ -52,3 +52,9 @@ export const LIMITS = {
 // Practice mode swaps the chain for an in-browser simulation. Used for the demo video and for
 // learning the flow without GEN. It never signs or sends anything.
 export const PRACTICE_KEY = "waymark.practice";
+
+// Demo video. "local" plays the bundled MP4 (downloaded once into memory so seeking and chapters work on any host,
+// even one that ignores HTTP Range requests). "youtube" embeds the YouTube upload instead.
+export const DEMO_SOURCE = "local";
+export const DEMO_YOUTUBE_ID = "SvVBq18ghyA";
+export const DEMO_YOUTUBE_URL = DEMO_YOUTUBE_ID ? `https://youtu.be/${DEMO_YOUTUBE_ID}` : "";

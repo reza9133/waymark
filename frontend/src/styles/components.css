@@ -117,3 +117,10 @@
 .method > header code { overflow-wrap: anywhere; word-break: break-word; white-space: normal; }
 .prose { min-width: 0; overflow-wrap: break-word; }
 .prose pre { max-width: 100%; }
+.videoframe { position: relative; }
+.vid-overlay { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 14px; background: linear-gradient(rgba(11,18,48,.18), rgba(11,18,48,.38)); color: #fff; text-align: center; padding: 20px; }
+.vid-play { width: 82px; height: 82px; border-radius: 50%; border: 0; cursor: pointer; background: rgba(255,255,255,.95); color: var(--navy); display: grid; place-items: center; box-shadow: 0 14px 40px rgba(8,12,35,.45); transition: transform .18s; }
+.vid-play:hover { transform: scale(1.07); } .vid-play svg { margin-left: 4px; }
+.vid-note, .vid-err { font-size: .85rem; color: #e6eaff; text-shadow: 0 1px 6px rgba(0,0,0,.5); } .vid-err a { color: #fff; text-decoration: underline; }
+.vid-loading { display: grid; gap: 10px; justify-items: center; width: min(320px, 80%); font-size: .9rem; }
+.vid-bar { width: 100%; height: 8px; border-radius: 99px; background: rgba(255,255,255,.28); overflow: hidden; } .vid-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--brass), var(--brass-2)); transition: width .2s; }

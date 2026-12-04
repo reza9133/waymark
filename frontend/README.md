@@ -98,6 +98,13 @@ npm run build && python3 scripts/make_demo_video.py   # needs: playwright (pytho
 FAST=1 python3 scripts/make_demo_video.py             # quick dry run, no video
 ```
 
+### Playing the video
+
+The demo player (`src/components/DemoPlayer.jsx`) downloads the MP4 once when you press play (with a progress bar) and plays it
+from a `blob:` URL. That makes seeking and the chapter buttons work on any host, including ones that ignore HTTP Range
+requests (a known problem with MP4 on some CDNs). In `src/config.js`, `DEMO_SOURCE = "youtube"` switches to a YouTube embed
+instead; `DEMO_YOUTUBE_ID` is also used for the "Watch on YouTube" link.
+
 ## Brand
 
 The Waymark mark (a trail "W" whose middle peak carries the first-finder pennant) is `public/favicon.svg` and

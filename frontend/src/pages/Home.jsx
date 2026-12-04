@@ -4,6 +4,7 @@ import { useAsync, useTitle } from "../lib/hooks.js";
 import { fmtGen } from "../lib/format.js";
 import { Reveal, CountUp, Skeleton, Ext } from "../components/ui.jsx";
 import { LINKS } from "../config.js";
+import DemoPlayer from "../components/DemoPlayer.jsx";
 
 function Contours() {
   const lines = Array.from({ length: 11 }, (_, i) => {
@@ -156,7 +157,7 @@ export default function Home() {
           <Reveal><div className="eyebrow">Demo</div><h2>See it work, start to finish</h2>
             <p className="lead">A screen recording of the real interface in practice mode: connect a wallet, switch network, read a brief, seal and file a claim, reveal it, get reviewed and withdraw.</p>
             <Link className="btn" to="/demo">Open the demo page</Link></Reveal>
-          <Reveal delay={100}><div className="videoframe"><video controls preload="metadata" poster="/demo/waymark-demo-poster.jpg" playsInline><source src="/demo/waymark-demo.mp4" type="video/mp4" />Your browser does not support video.</video></div></Reveal>
+          <Reveal delay={100}><DemoPlayer /></Reveal>
         </div>
       </section>
 
