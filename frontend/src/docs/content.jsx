@@ -81,7 +81,7 @@ export const PAGES = [
     <h2 id="network">2. Switch to Studionet</h2>
     <p>If your wallet is on another network, Waymark shows a <b>Switch network</b> message. One click asks your wallet to switch, and to add GenLayer Studionet first if it is missing (chain id {CHAIN.id}).</p>
     <h2 id="gen">3. Get GEN</h2>
-    <p>Studionet is a test network. Use the GenLayer Studio faucet to fund your address. You need a little GEN for the stake and for transaction fees.</p>
+    <p>Studionet is a test network, so you need a little test GEN for the stake and for transaction fees. How to obtain it is up to GenLayer: check the <Ext href={LINKS.genlayerDocs}>official documentation</Ext> and community channels. No GEN yet? Use practice mode below to try the whole flow first.</p>
     <h2 id="hunt">4. Hunt</h2>
     <ol><li>Open a bounty and read its <b>brief</b> and <b>findings index</b>.</li><li>On <Link to="/hunt">Hunt</Link>, write one report and let the page hash it.</li><li><b>Seal</b> the commitment. Your salt is saved in this browser. Back it up.</li><li><b>Deposit</b> the stake as credit if needed, then <b>file</b>.</li><li>Host the report at an HTTPS URL, then <b>reveal</b> before the deadline.</li><li>Anyone triggers <b>review</b> when your claim reaches the head of the queue. If you are accepted, withdraw your credit on <Link to="/account">Account</Link>.</li></ol>
     <h2 id="practice">Try it without GEN</h2>
@@ -226,6 +226,8 @@ npm test           # commitment vectors, formatting, read-path checks`}</code></
     <h2 id="cloudflare">Cloudflare Pages</h2>
     <Table head={["Setting", "Value"]} rows={[["Framework preset", "Vite (or None)"], ["Build command", <code>npm run build</code>], ["Build output directory", <code>dist</code>], ["Node version", "20 or newer"]]} />
     <p><code>public/_redirects</code> sends every path to <code>index.html</code> so deep links like <code>/bounty/…</code> work, and <code>public/_headers</code> adds security and cache headers.</p>
+    <h2 id="player">Demo video playback</h2>
+    <p>The demo player downloads <code>public/demo/waymark-demo.mp4</code> once when you press play and plays it from memory, so seeking and chapters work even on hosts that ignore HTTP Range requests. Set <code>DEMO_SOURCE</code> to <code>"youtube"</code> in <code>src/config.js</code> to embed the YouTube upload instead (<code>DEMO_YOUTUBE_ID</code>).</p>
     <h2 id="video">Re-record the demo video</h2>
     <p><code>scripts/make_demo_video.py</code> drives the built site in practice mode with Playwright, overlays captions, and encodes <code>public/demo/waymark-demo.mp4</code> with ffmpeg.</p>
     <h2 id="links">Links</h2>

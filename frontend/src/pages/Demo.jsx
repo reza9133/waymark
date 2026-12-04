@@ -7,14 +7,14 @@ import { useTitle } from "../lib/hooks.js";
 
 const FALLBACK = [
   [0, "Introduction", "What Waymark is and the problem it solves."],
-  [10, "Connect a wallet", "EIP-6963 discovery lists every installed wallet."],
-  [28, "Switch to GenLayer Studionet", "A wrong-network wallet gets a clear prompt and a one-click switch."],
-  [42, "Read a bounty", "Brief, claims queue in filing order, and the findings index."],
-  [75, "Write and seal a report", "The report hash and a salted commitment are computed in your browser."],
-  [100, "Stake and file", "Deposit credit, then file. The order of filing is the priority number."],
-  [128, "Reveal", "Host the report and reveal URL, hash and salt against the commitment."],
-  [150, "AI review", "Validators judge the head of the queue and the contract pays out."],
-  [175, "Withdraw and disconnect", "Pull your credit, then disconnect the wallet."],
+  [21, "Connect a wallet", "EIP-6963 discovery lists every installed wallet."],
+  [31, "Switch to GenLayer Studionet", "A wrong-network wallet gets a clear prompt and a one-click switch."],
+  [58, "Read a bounty", "Brief, claims queue in filing order, and the findings index."],
+  [103, "Write and seal a report", "The report hash and a salted commitment are computed in your browser."],
+  [152, "Stake and file", "Deposit credit, then file. The order of filing is the priority number."],
+  [188, "Reveal", "Host the report and reveal URL, hash and salt against the commitment."],
+  [220, "AI review", "Validators judge the head of the queue and the contract pays out."],
+  [265, "Withdraw and disconnect", "Pull your credit, then disconnect the wallet."],
 ];
 
 const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
